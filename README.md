@@ -1,6 +1,12 @@
 ![Awesome Enterprise Search Extensions Banner](assets/banner.svg)
 
-# Awesome Enterprise Search Extensions
+<p align="left">
+  <a href="https://github.com/ishandutta2007/Awesome-Awesome-Awesome"><img src="https://img.shields.io/badge/Awesome-%E2%9C%94-blueviolet?style=flat-square&logo=github" alt="Awesome"/></a>
+  <a href="https://discord.gg/jc4xtF58Ve"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" /></a>
+  <a href="https://github.com/ishandutta2007"><img alt="GitHub followers" src="https://img.shields.io/github/followers/ishandutta2007?label=Follow" /></a>
+</p>
+
+# 🔍 Awesome Enterprise Search Extensions
 
 ## Curated Ecosystem of Enterprise Search Plugins, Vector Search, LTR & RAG Connectors
 
@@ -24,7 +30,7 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 
 
 
-## Table of Contents
+## 📋 Table of Contents
 
 - [SaaS/Hosted Platforms](#saashosted-platforms)
 
@@ -36,11 +42,11 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 
 
 
-## Sector Overview & Market Dynamics
+## 📊 Sector Overview & Market Dynamics
 
 The global enterprise search market is estimated at **$6.5B–$8.0B** in 2026–2027, driven by rapid adoption of neural/vector retrieval, RAG pipelines, and AI-powered workplace assistants. The market is **moderately fragmented**: while Elastic, Glean, and Algolia lead across developer, workplace, and site-search segments, specialized vendors (Coveo, Bloomreach, Lucidworks, Sinequa) and open-source extensions continue to capture significant vertical and self-hosted share.
 
-## SaaS/Hosted Platforms
+## ☁️ SaaS/Hosted Platforms
 
 | Product | Description | Pricing | Free Tier Limit | Company Size (Revenue / Valuation) |
 | :--- | :--- | :--- | :--- | :--- |
@@ -57,7 +63,7 @@ The global enterprise search market is estimated at **$6.5B–$8.0B** in 2026–
 
 
 
-## Open-Source GitHub Projects
+## 🛠️ Open-Source GitHub Projects
 
 - **[Crawl4AI](https://github.com/unclecode/crawl4ai)** [![GitHub stars](https://img.shields.io/github/stars/unclecode/crawl4ai?style=social&color=white)](https://github.com/unclecode/crawl4ai/stargazers)  
   Open-source LLM-friendly web crawling and clean Markdown extraction engine designed to feed enterprise search indices and RAG pipelines.
@@ -121,7 +127,7 @@ The global enterprise search market is estimated at **$6.5B–$8.0B** in 2026–
 
 
 
-## How to Contribute
+## 🤝 How to Contribute
 
 
 
