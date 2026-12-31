@@ -40,6 +40,10 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 
 
 
+## Sector Overview & Market Dynamics
+
+The global enterprise search market is estimated at **$6.5B–$8.0B** in 2026–2027, driven by rapid adoption of neural/vector retrieval, RAG pipelines, and AI-powered workplace assistants. The market is **moderately fragmented**: while Elastic, Glean, and Algolia lead across developer, workplace, and site-search segments, specialized vendors (Coveo, Bloomreach, Lucidworks, Sinequa) and open-source extensions continue to capture significant vertical and self-hosted share.
+
 ## SaaS/Hosted Platforms
 
 | Product | Description | Pricing | Free Tier Limit | Company Size (Revenue / Valuation) |
