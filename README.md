@@ -1,3 +1,5 @@
+![Awesome Enterprise Search Extensions Banner](assets/banner.svg)
+
 # Awesome Enterprise Search Extensions
 
 ## Curated Ecosystem of Enterprise Search Plugins, Vector Search, LTR & RAG Connectors
