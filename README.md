@@ -1,18 +1,12 @@
-# Awesome-Enterprise-Search-Extensions
+# Awesome Enterprise Search Extensions
 
-## Top Enterprise Search Extensions Ecosystem
+## Curated Ecosystem of Enterprise Search Plugins, Vector Search, LTR & RAG Connectors
 
-
-
-**Curated List of SaaS Products & Open-Source GitHub Projects**  
-
-*Focused on Search Engine Plugins, Neural & Vector Search Extensions, Learning-to-Rank (LTR), Crawlers & Enterprise Connectors*  
-
+**Curated List of SaaS Platforms & Open-Source GitHub Projects**  
+*Focused on Enterprise Search Engine Plugins, Neural & Vector Search Extensions, Learning-to-Rank (LTR), Document Parsers, Crawlers & ACL-Aware Connectors*  
 **Last updated: January 2027**
 
-
-
-This repository tracks notable **SaaS platforms** and **open-source projects** for **Enterprise Search Extensions**. These tools extend core search engines with neural/semantic retrieval, Learning-to-Rank (LTR) relevance models, phonetic and morphological analyzers, enterprise SaaS/document connectors, and security/governance plugins.
+This repository tracks the leading **SaaS platforms** and **open-source GitHub projects** for **Enterprise Search Extensions**. These tools extend core search engines—such as OpenSearch, Elasticsearch, Apache Solr, and PostgreSQL—with neural/semantic retrieval, Learning-to-Rank (LTR) relevance models, phonetic and morphological analyzers, enterprise SaaS/document connectors, and RBAC/ACL security plugins.
 
 
 
