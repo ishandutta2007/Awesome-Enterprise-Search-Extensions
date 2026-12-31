@@ -152,3 +152,13 @@ Star the repo if you find it useful!
 - This is a **community-curated** list — not exhaustive and not an endorsement.
 
 - Enterprise search connectors aggregate data from sensitive internal repositories (Google Drive, Slack, SharePoint, Jira); always preserve source-system Access Control Lists (ACLs) and enforce document-level security so users cannot retrieve unauthorized records.
+
+## 📈 Star History
+
+[![Star History Chart](https://www.star-history.com/svg?repos=ishandutta2007/Awesome-Enterprise-Search-Extensions&type=date&legend=top-left)](https://www.star-history.com/#ishandutta2007/Awesome-Enterprise-Search-Extensions&type=date&legend=top-left)
+
+## 💖 Support
+
+Thank you for exploring **Awesome Enterprise Search Extensions**! If you find this curated list helpful, please **star**, **fork**, and **share** this repository with your team and the search engineering community.
+
+☕ **[Buy me a coffee / Sponsor on GitHub](https://github.com/sponsors/ishandutta2007)**
