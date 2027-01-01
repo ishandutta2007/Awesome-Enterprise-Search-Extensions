@@ -65,58 +65,58 @@ The global enterprise search market is estimated at **$6.5B–$8.0B** in 2026–
 
 ## 🛠️ Open-Source GitHub Projects
 
-- **[Crawl4AI](https://github.com/unclecode/crawl4ai)** [![GitHub stars](https://img.shields.io/github/stars/unclecode/crawl4ai?style=social&color=white)](https://github.com/unclecode/crawl4ai/stargazers)  
+- **[Crawl4AI](https://github.com/unclecode/crawl4ai)** [![GitHub_Stars](https://img.shields.io/github/stars/unclecode/crawl4ai?style=social&color=white)](https://github.com/unclecode/crawl4ai/stargazers)  
   Open-source LLM-friendly web crawling and clean Markdown extraction engine designed to feed enterprise search indices and RAG pipelines.
 
-- **[Onyx (formerly Danswer)](https://github.com/onyx-dot-app/onyx)** [![GitHub stars](https://img.shields.io/github/stars/onyx-dot-app/onyx?style=social&color=white)](https://github.com/onyx-dot-app/onyx/stargazers)  
+- **[Onyx (formerly Danswer)](https://github.com/onyx-dot-app/onyx)** [![GitHub_Stars](https://img.shields.io/github/stars/onyx-dot-app/onyx?style=social&color=white)](https://github.com/onyx-dot-app/onyx/stargazers)  
   Leading open-source enterprise workplace search platform featuring 40+ connectors (Slack, Google Drive, Confluence, Jira, GitHub, SharePoint) and permission-aware hybrid retrieval.
 
-- **[pgvector](https://github.com/pgvector/pgvector)** [![GitHub stars](https://img.shields.io/github/stars/pgvector/pgvector?style=social&color=white)](https://github.com/pgvector/pgvector/stargazers)  
+- **[pgvector](https://github.com/pgvector/pgvector)** [![GitHub_Stars](https://img.shields.io/github/stars/pgvector/pgvector?style=social&color=white)](https://github.com/pgvector/pgvector/stargazers)  
   Popular open-source vector similarity search extension for PostgreSQL enabling exact and approximate nearest neighbor (HNSW/IVFFlat) search alongside relational queries.
 
-- **[Airbyte](https://github.com/airbytehq/airbyte)** [![GitHub stars](https://img.shields.io/github/stars/airbytehq/airbyte?style=social&color=white)](https://github.com/airbytehq/airbyte/stargazers)  
+- **[Airbyte](https://github.com/airbytehq/airbyte)** [![GitHub_Stars](https://img.shields.io/github/stars/airbytehq/airbyte?style=social&color=white)](https://github.com/airbytehq/airbyte/stargazers)  
   Extensible open-source data integration platform providing hundreds of pre-built connectors to sync SaaS apps, APIs, and databases into search engines and vector stores.
 
-- **[Unstructured](https://github.com/Unstructured-IO/unstructured)** [![GitHub stars](https://img.shields.io/github/stars/Unstructured-IO/unstructured?style=social&color=white)](https://github.com/Unstructured-IO/unstructured/stargazers)  
+- **[Unstructured](https://github.com/Unstructured-IO/unstructured)** [![GitHub_Stars](https://img.shields.io/github/stars/Unstructured-IO/unstructured?style=social&color=white)](https://github.com/Unstructured-IO/unstructured/stargazers)  
   Open-source preprocessing and ingestion library transforming complex PDFs, Word documents, HTML, and images into clean, chunked JSON elements for search and RAG pipelines.
 
-- **[ParadeDB (`pg_search`)](https://github.com/paradedb/paradedb)** [![GitHub stars](https://img.shields.io/github/stars/paradedb/paradedb?style=social&color=white)](https://github.com/paradedb/paradedb/stargazers)  
+- **[ParadeDB (`pg_search`)](https://github.com/paradedb/paradedb)** [![GitHub_Stars](https://img.shields.io/github/stars/paradedb/paradedb?style=social&color=white)](https://github.com/paradedb/paradedb/stargazers)  
   Open-source PostgreSQL extension powered by Rust's Tantivy library adding BM25 full-text search, custom tokenizers, faceted aggregations, and hybrid ranking to Postgres.
 
-- **[Vespa Ranking & Tensor Extensions](https://github.com/vespa-engine/vespa)** [![GitHub stars](https://img.shields.io/github/stars/vespa-engine/vespa?style=social&color=white)](https://github.com/vespa-engine/vespa/stargazers)  
+- **[Vespa Ranking & Tensor Extensions](https://github.com/vespa-engine/vespa)** [![GitHub_Stars](https://img.shields.io/github/stars/vespa-engine/vespa?style=social&color=white)](https://github.com/vespa-engine/vespa/stargazers)  
   Open-source search engine framework allowing custom ONNX/XGBoost/LightGBM models and tensor expressions to execute natively during multi-phase document ranking.
 
-- **[Marqo](https://github.com/marqo-ai/marqo)** [![GitHub stars](https://img.shields.io/github/stars/marqo-ai/marqo?style=social&color=white)](https://github.com/marqo-ai/marqo/stargazers)  
+- **[Marqo](https://github.com/marqo-ai/marqo)** [![GitHub_Stars](https://img.shields.io/github/stars/marqo-ai/marqo?style=social&color=white)](https://github.com/marqo-ai/marqo/stargazers)  
   Open-source end-to-end multimodal (text + image) tensor search engine extending OpenSearch with integrated embedding inference.
 
-- **[ZomboDB](https://github.com/zombodb/zombodb)** [![GitHub stars](https://img.shields.io/github/stars/zombodb/zombodb?style=social&color=white)](https://github.com/zombodb/zombodb/stargazers)  
+- **[ZomboDB](https://github.com/zombodb/zombodb)** [![GitHub_Stars](https://img.shields.io/github/stars/zombodb/zombodb?style=social&color=white)](https://github.com/zombodb/zombodb/stargazers)  
   Open-source PostgreSQL extension that transparently creates and maintains real-time Elasticsearch or OpenSearch indices for Postgres tables using native SQL syntax.
 
-- **[Apache Tika](https://github.com/apache/tika)** [![GitHub stars](https://img.shields.io/github/stars/apache/tika?style=social&color=white)](https://github.com/apache/tika/stargazers)  
+- **[Apache Tika](https://github.com/apache/tika)** [![GitHub_Stars](https://img.shields.io/github/stars/apache/tika?style=social&color=white)](https://github.com/apache/tika/stargazers)  
   Foundational open-source content analysis toolkit that detects and extracts metadata and structured text from over a thousand file formats (PDF, Office, HTML) for search indexing.
 
-- **[Rerankers (AnswerDotAI)](https://github.com/AnswerDotAI/rerankers)** [![GitHub stars](https://img.shields.io/github/stars/AnswerDotAI/rerankers?style=social&color=white)](https://github.com/AnswerDotAI/rerankers/stargazers)  
+- **[Rerankers (AnswerDotAI)](https://github.com/AnswerDotAI/rerankers)** [![GitHub_Stars](https://img.shields.io/github/stars/AnswerDotAI/rerankers?style=social&color=white)](https://github.com/AnswerDotAI/rerankers/stargazers)  
   Unified open-source cross-encoder, ColBERT, and FlashRank re-ranking extensions on top of first-stage search results.
 
-- **[Fess](https://github.com/codelibs/fess)** [![GitHub stars](https://img.shields.io/github/stars/codelibs/fess?style=social&color=white)](https://github.com/codelibs/fess/stargazers)  
+- **[Fess](https://github.com/codelibs/fess)** [![GitHub_Stars](https://img.shields.io/github/stars/codelibs/fess?style=social&color=white)](https://github.com/codelibs/fess/stargazers)  
   Comprehensive open-source enterprise search server extending OpenSearch/Elasticsearch with built-in web, file system, SMB, database, and office document crawlers.
 
-- **[Quepid](https://github.com/o19s/quepid)** [![GitHub stars](https://img.shields.io/github/stars/o19s/quepid?style=social&color=white)](https://github.com/o19s/quepid/stargazers)  
+- **[Quepid](https://github.com/o19s/quepid)** [![GitHub_Stars](https://img.shields.io/github/stars/o19s/quepid?style=social&color=white)](https://github.com/o19s/quepid/stargazers)  
   Open-source search relevance engineering workbench enabling teams to score query results, run NDCG/MRR evaluations, and tune Elasticsearch, OpenSearch, and Solr rankings.
 
-- **[Search Array](https://github.com/softwaredoug/searcharray)** [![GitHub stars](https://img.shields.io/github/stars/softwaredoug/searcharray?style=social&color=white)](https://github.com/softwaredoug/searcharray/stargazers)  
+- **[Search Array](https://github.com/softwaredoug/searcharray)** [![GitHub_Stars](https://img.shields.io/github/stars/softwaredoug/searcharray?style=social&color=white)](https://github.com/softwaredoug/searcharray/stargazers)  
   Lightweight open-source Python library bringing Lucene-style BM25 scoring, phrase matching, and relevance prototyping directly into pandas DataFrames.
 
-- **[OpenSearch Security Plugin](https://github.com/opensearch-project/security)** [![GitHub stars](https://img.shields.io/github/stars/opensearch-project/security?style=social&color=white)](https://github.com/opensearch-project/security/stargazers)  
+- **[OpenSearch Security Plugin](https://github.com/opensearch-project/security)** [![GitHub_Stars](https://img.shields.io/github/stars/opensearch-project/security?style=social&color=white)](https://github.com/opensearch-project/security/stargazers)  
   Enterprise-grade open-source security extension providing TLS encryption, RBAC, document-level and field-level security, audit logging, and OIDC/SAML/LDAP auth.
 
-- **[OpenSearch k-NN Plugin](https://github.com/opensearch-project/k-NN)** [![GitHub stars](https://img.shields.io/github/stars/opensearch-project/k-NN?style=social&color=white)](https://github.com/opensearch-project/k-NN/stargazers)  
+- **[OpenSearch k-NN Plugin](https://github.com/opensearch-project/k-NN)** [![GitHub_Stars](https://img.shields.io/github/stars/opensearch-project/k-NN?style=social&color=white)](https://github.com/opensearch-project/k-NN/stargazers)  
   High-performance open-source vector similarity extension for OpenSearch powered by FAISS, NMSLIB, and Lucene HNSW engines for billion-scale semantic search.
 
-- **[OpenSearch Neural Search Plugin](https://github.com/opensearch-project/neural-search)** [![GitHub stars](https://img.shields.io/github/stars/opensearch-project/neural-search?style=social&color=white)](https://github.com/opensearch-project/neural-search/stargazers)  
+- **[OpenSearch Neural Search Plugin](https://github.com/opensearch-project/neural-search)** [![GitHub_Stars](https://img.shields.io/github/stars/opensearch-project/neural-search?style=social&color=white)](https://github.com/opensearch-project/neural-search/stargazers)  
   Official open-source plugin extending OpenSearch with semantic k-NN search, sparse neural retrieval, hybrid score normalization, and automated ingestion-time text embeddings.
 
-- **[Apache ManifoldCF](https://github.com/apache/manifoldcf)** [![GitHub stars](https://img.shields.io/github/stars/apache/manifoldcf?style=social&color=white)](https://github.com/apache/manifoldcf/stargazers)  
+- **[Apache ManifoldCF](https://github.com/apache/manifoldcf)** [![GitHub_Stars](https://img.shields.io/github/stars/apache/manifoldcf?style=social&color=white)](https://github.com/apache/manifoldcf/stargazers)  
   Open-source framework for connecting enterprise content repositories (SharePoint, CMIS, FileNet, JDBC) to target search engines while preserving document-level ACL permissions.
 
 - **Ecosystem Extensions**: **OpenSearch/Elasticsearch Learning-to-Rank (LTR)** plugins, **Elasticsearch Ingest Attachment & Analysis Plugins** (ICU, Kuromoji, SmartCN, Phonetic), **Apache Solr LTR & Vector Modules**, and **Phonetic & ICU Analyzer Plugins (CodeLibs)**.
